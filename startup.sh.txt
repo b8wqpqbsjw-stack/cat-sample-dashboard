@@ -1,0 +1,8 @@
+
+#!/bin/bash
+
+pip install -r requirements.txt
+
+streamlit run cat_sample_report_app.py \
+    --server.port=8000 \
+    --server.address=0.0.0.0

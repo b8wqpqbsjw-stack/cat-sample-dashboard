@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+pdf2image
+pytesseract
+pandas
+plotly
+msal
+requests
+Pillow
